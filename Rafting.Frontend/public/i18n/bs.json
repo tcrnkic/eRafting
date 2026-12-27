@@ -141,7 +141,10 @@
     "OPEN_MENU": "Otvori meni"
   },
     "OWNER": {
-    "MENU": { "OVERVIEW": "Pregled" },
+    "MENU": {
+      "OVERVIEW": "Pregled",
+      "BOATS": "Čamci"
+    },  
     "HOME": {
       "TITLE": "Pregled",
       "EMPTY_TITLE": "Počnite dodavanjem prve ture",
@@ -187,7 +190,32 @@
     "TITLE": "Postavke",
     "EMPTY": "Ovdje dolaze postavke aplikacije (npr. podaci o firmi, podrazumijevana valuta, pravila poslovanja). Lični podaci i lozinka su na stranici „Moj profil”."
   },
-  
+  "FLEET": {
+  "BOAT_TYPE": {
+    "RAFT": "Raft čamac",
+    "CATAMARAN": "Katamaran",
+    "KAYAK": "Kajak"
+  },
+  "BOAT_CONDITION": {
+    "OPERATIONAL": "Ispravan",
+    "IN_SERVICE": "U servisu",
+    "RETIRED": "Ispisan"
+  },
+  "BOATS": {
+    "TITLE": "Čamci",
+    "SUBTITLE": "Čamci agencije. Samo ispravan čamac može se dodijeliti turi.",
+    "SEARCH": "Pretraga po nazivu",
+    "NAME": "Naziv",
+    "TYPE": "Tip",
+    "CAPACITY": "Kapacitet",
+    "CONDITION": "Stanje",
+    "NO_DATA": "Nema čamaca za prikaz",
+    "DELETE_TITLE": "Brisanje čamca",
+    "DELETE_MESSAGE": "Čamac \"{{name}}\" bit će uklonjen iz liste. Ova radnja se ne može poništiti.",
+    "DELETE_CONFIRM": "Obriši čamac",
+    "DELETED": "Čamac je obrisan."
+  }
+},
   "EXCHANGE_RATES": {
     "TITLE": "Kursna lista",
     "SUBTITLE": "Koliko KM vrijedi 1 jedinica valute. Kurs važi od svog datuma do sljedećeg kursa iste valute.",

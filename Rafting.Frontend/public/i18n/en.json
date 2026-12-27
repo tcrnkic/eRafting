@@ -140,7 +140,10 @@
     "OPEN_MENU": "Otvori meni"
   },
      "OWNER": {
-    "MENU": { "OVERVIEW": "Overview" },
+    "MENU": {
+  "OVERVIEW": "Overview",
+  "BOATS": "Boats"
+},
     "HOME": {
       "TITLE": "Overview",
       "EMPTY_TITLE": "Start by adding your first tour",
@@ -186,6 +189,32 @@
     "TITLE": "Settings",
     "EMPTY": "Application settings go here (e.g. company details, default currency, business rules). Personal data and password are on the “My profile” page."
   },
+  "FLEET": {
+  "BOAT_TYPE": {
+    "RAFT": "Raft",
+    "CATAMARAN": "Catamaran",
+    "KAYAK": "Kayak"
+  },
+  "BOAT_CONDITION": {
+    "OPERATIONAL": "Operational",
+    "IN_SERVICE": "In service",
+    "RETIRED": "Retired"
+  },
+  "BOATS": {
+    "TITLE": "Boats",
+    "SUBTITLE": "Your agency's boats. Only an operational boat can be assigned to a tour.",
+    "SEARCH": "Search by name",
+    "NAME": "Name",
+    "TYPE": "Type",
+    "CAPACITY": "Capacity",
+    "CONDITION": "Condition",
+    "NO_DATA": "No boats to show",
+    "DELETE_TITLE": "Delete boat",
+    "DELETE_MESSAGE": "The boat \"{{name}}\" will be removed from the list. This cannot be undone.",
+    "DELETE_CONFIRM": "Delete boat",
+    "DELETED": "Boat deleted."
+  }
+},
   "EXCHANGE_RATES": {
     "TITLE": "Exchange rates",
     "SUBTITLE": "How many KM one unit of a currency is worth. A rate is valid from its date until the next rate of the same currency.",

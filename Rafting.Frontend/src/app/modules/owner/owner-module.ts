@@ -4,10 +4,10 @@ import { SharedModule } from '../shared/shared-module';
 import { OwnerHomeComponent } from './owner-home/owner-home.component';
 import { OwnerLayoutComponent } from './owner-layout/owner-layout.component';
 import { OwnerRoutingModule } from './owner-routing-module';
-
+import { BoatsComponent } from './fleet/boats/boats.component';
 
 @NgModule({
-  declarations: [OwnerLayoutComponent, OwnerHomeComponent],
+  declarations: [OwnerLayoutComponent, OwnerHomeComponent, BoatsComponent],
   imports: [
     OwnerRoutingModule,
     SharedModule,

@@ -142,7 +142,8 @@
      "OWNER": {
     "MENU": {
   "OVERVIEW": "Overview",
-  "BOATS": "Boats"
+  "BOATS": "Boats",
+  "EQUIPMENT": "Equipment"
 },
     "HOME": {
       "TITLE": "Overview",
@@ -190,6 +191,38 @@
     "EMPTY": "Application settings go here (e.g. company details, default currency, business rules). Personal data and password are on the “My profile” page."
   },
   "FLEET": {
+      "EQUIPMENT_CATEGORY": {
+    "HELMET": "Helmet",
+    "LIFE_JACKET": "Life jacket",
+    "PADDLE": "Paddle",
+    "WETSUIT": "Wetsuit",
+    "OTHER": "Other"
+  },
+  "EQUIPMENT_CONDITION": {
+    "GOOD": "Good",
+    "DAMAGED": "Damaged",
+    "RETIRED": "Retired"
+  },
+  "EQUIPMENT": {
+    "TITLE": "Equipment",
+    "SUBTITLE": "Your agency's equipment by category, size and quantity.",
+    "ADD": "Add equipment",
+    "ADD_TITLE": "New equipment",
+    "EDIT_TITLE": "Edit equipment",
+    "CATEGORY": "Category",
+    "SIZE": "Size",
+    "SIZE_HINT": "Optional, e.g. S, M, L or 42",
+    "QUANTITY": "Quantity",
+    "QUANTITY_HINT": "Cannot be negative",
+    "CONDITION": "Condition",
+    "NO_DATA": "No equipment to show",
+    "CREATED": "Equipment added.",
+    "UPDATED": "Equipment updated.",
+    "DELETE_TITLE": "Delete equipment",
+    "DELETE_MESSAGE": "The item \"{{name}}\" will be removed from the list. This cannot be undone.",
+    "DELETE_CONFIRM": "Delete equipment",
+    "DELETED": "Equipment deleted."
+  },
   "BOAT_TYPE": {
     "RAFT": "Raft",
     "CATAMARAN": "Catamaran",

@@ -4,6 +4,7 @@ import { MyProfileComponent } from '../account/my-profile/my-profile.component';
 import { OwnerHomeComponent } from './owner-home/owner-home.component';
 import { OwnerLayoutComponent } from './owner-layout/owner-layout.component';
 import { BoatsComponent } from './fleet/boats/boats.component';
+import { EquipmentComponent } from './fleet/equipment/equipment.component';
 
 const routes: Routes = [
   {
@@ -14,6 +15,7 @@ const routes: Routes = [
       // ista stranica kao /admin/profile, deklarisana u AccountModule
       { path: 'profile', component: MyProfileComponent },
       { path: 'boats', component: BoatsComponent },
+      { path: 'equipment', component: EquipmentComponent },
     ]
   }
 ];

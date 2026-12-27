@@ -57,3 +57,51 @@ export interface CreateBoatCommand {
 
 /** PUT /Boats/{id}: isto tijelo kao kod kreiranja, id ide u adresu. */
 export type UpdateBoatCommand = CreateBoatCommand;
+
+// ===================== OPREMA =====================
+
+export enum EquipmentCategory {
+  Helmet = 1,
+  LifeJacket = 2,
+  Paddle = 3,
+  Wetsuit = 4,
+  Other = 5
+}
+
+export enum EquipmentCondition {
+  Good = 1,
+  Damaged = 2,
+  Retired = 3
+}
+
+/** Query parametri za GET /Equipment. Filteri su opcionalni i kombinuju se. */
+export class ListEquipmentRequest extends BasePagedQuery {
+  category?: EquipmentCategory | null;
+  condition?: EquipmentCondition | null;
+  /** dio veličine, npr. "M" */
+  size?: string | null;
+}
+
+/** Corresponds to: ListEquipmentQueryDto.cs */
+export interface ListEquipmentQueryDto {
+  id: number;
+  category: EquipmentCategory;
+  size: string | null;
+  quantity: number;
+  condition: EquipmentCondition;
+}
+
+export type ListEquipmentResponse = PageResult<ListEquipmentQueryDto>;
+
+/** Corresponds to: CreateEquipmentCommand.cs */
+export interface CreateEquipmentCommand {
+  category: EquipmentCategory;
+  /** null = oprema bez veličine */
+  size: string | null;
+  /** cijeli broj >= 0 */
+  quantity: number;
+  condition: EquipmentCondition;
+}
+
+/** PUT /Equipment/{id}: isto tijelo, id ide u adresu. */
+export type UpdateEquipmentCommand = CreateEquipmentCommand;

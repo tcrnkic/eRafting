@@ -141,7 +141,11 @@
     "OPEN_MENU": "Otvori meni"
   },
     "OWNER": {
-    "MENU": { "OVERVIEW": "Pregled" },
+    "MENU": {
+      "OVERVIEW": "Pregled",
+      "BOATS": "Čamci",
+      "EQUIPMENT": "Oprema"
+    },  
     "HOME": {
       "TITLE": "Pregled",
       "EMPTY_TITLE": "Počnite dodavanjem prve ture",
@@ -187,7 +191,72 @@
     "TITLE": "Postavke",
     "EMPTY": "Ovdje dolaze postavke aplikacije (npr. podaci o firmi, podrazumijevana valuta, pravila poslovanja). Lični podaci i lozinka su na stranici „Moj profil”."
   },
+  "FLEET": {
+      "EQUIPMENT_CATEGORY": {
+    "HELMET": "Kaciga",
+    "LIFE_JACKET": "Prsluk za spašavanje",
+    "PADDLE": "Veslo",
+    "WETSUIT": "Neopren odijelo",
+    "OTHER": "Ostalo"
+  },
+  "EQUIPMENT_CONDITION": {
+    "GOOD": "Ispravno",
+    "DAMAGED": "Oštećeno",
+    "RETIRED": "Ispisano"
+  },
+  "EQUIPMENT": {
+    "TITLE": "Oprema",
+    "SUBTITLE": "Oprema agencije po kategoriji, veličini i količini.",
+    "ADD": "Dodaj opremu",
+    "ADD_TITLE": "Nova oprema",
+    "EDIT_TITLE": "Izmjena opreme",
+    "CATEGORY": "Kategorija",
+    "SIZE": "Veličina",
+    "SIZE_HINT": "Opciono, npr. S, M, L ili 42",
+    "QUANTITY": "Količina",
+    "QUANTITY_HINT": "Ne može biti negativna",
+    "CONDITION": "Stanje",
+    "NO_DATA": "Nema opreme za prikaz",
+    "CREATED": "Oprema je dodana.",
+    "UPDATED": "Oprema je izmijenjena.",
+    "DELETE_TITLE": "Brisanje opreme",
+    "DELETE_MESSAGE": "Stavka \"{{name}}\" bit će uklonjena iz liste. Ova radnja se ne može poništiti.",
+    "DELETE_CONFIRM": "Obriši opremu",
+    "DELETED": "Oprema je obrisana."
+  },
+  "BOAT_TYPE": {
+    "RAFT": "Raft čamac",
+    "CATAMARAN": "Katamaran",
+    "KAYAK": "Kajak"
+  },
+  "BOAT_CONDITION": {
+    "OPERATIONAL": "Ispravan",
+    "IN_SERVICE": "U servisu",
+    "RETIRED": "Ispisan"
+  },
+  "BOATS": {
+    "TITLE": "Čamci",
+    "SUBTITLE": "Čamci agencije. Samo ispravan čamac može se dodijeliti turi.",
+    "SEARCH": "Pretraga po nazivu",
+    "NAME": "Naziv",
+    "TYPE": "Tip",
+    "CAPACITY": "Kapacitet",
+    "CONDITION": "Stanje",
+    "NO_DATA": "Nema čamaca za prikaz",
+    "DELETE_TITLE": "Brisanje čamca",
+    "DELETE_MESSAGE": "Čamac \"{{name}}\" bit će uklonjen iz liste. Ova radnja se ne može poništiti.",
+    "DELETE_CONFIRM": "Obriši čamac",
+    "DELETED": "Čamac je obrisan.",
+        "ADD": "Dodaj čamac",
+    "ADD_TITLE": "Novi čamac",
+    "EDIT_TITLE": "Izmjena čamca",
+    "CAPACITY_HINT": "Od {{min}} do {{max}} osoba",
+    "CONDITION_HINT": "Samo ispravan čamac može se dodijeliti turi.",
+    "CREATED": "Čamac je dodan.",
+    "UPDATED": "Čamac je izmijenjen."
+  }
   
+},
   "EXCHANGE_RATES": {
     "TITLE": "Kursna lista",
     "SUBTITLE": "Koliko KM vrijedi 1 jedinica valute. Kurs važi od svog datuma do sljedećeg kursa iste valute.",

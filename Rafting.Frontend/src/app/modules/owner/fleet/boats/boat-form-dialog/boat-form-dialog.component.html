@@ -1,0 +1,69 @@
+<h2 mat-dialog-title>
+  {{ (isEdit ? 'FLEET.BOATS.EDIT_TITLE' : 'FLEET.BOATS.ADD_TITLE') | translate }}
+</h2>
+
+<form [formGroup]="form" (ngSubmit)="save()" class="boat-form">
+  <mat-dialog-content>
+    @if (formError) {
+      <div class="error-banner" role="alert">
+        <mat-icon>error</mat-icon>
+        <span>{{ formError }}</span>
+      </div>
+    }
+
+    <mat-form-field appearance="outline" subscriptSizing="dynamic">
+      <mat-label>{{ 'FLEET.BOATS.NAME' | translate }}</mat-label>
+      <input matInput formControlName="name" [maxlength]="nameMaxLength" autocomplete="off" />
+      <mat-error><app-fit-field-error [control]="form.controls.name" /></mat-error>
+    </mat-form-field>
+
+    <div class="row">
+      <mat-form-field appearance="outline" subscriptSizing="dynamic">
+        <mat-label>{{ 'FLEET.BOATS.TYPE' | translate }}</mat-label>
+        <mat-select formControlName="type">
+          @for (o of typeOptions; track o.value) {
+            <mat-option [value]="o.value">{{ o.labelKey | translate }}</mat-option>
+          }
+        </mat-select>
+        <mat-error><app-fit-field-error [control]="form.controls.type" /></mat-error>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" subscriptSizing="dynamic">
+        <mat-label>{{ 'FLEET.BOATS.CAPACITY' | translate }}</mat-label>
+        <input
+          matInput
+          type="number"
+          formControlName="capacity"
+          [min]="minCapacity"
+          [max]="maxCapacity"
+          step="1"
+        />
+        <mat-hint>{{ 'FLEET.BOATS.CAPACITY_HINT' | translate: { min: minCapacity, max: maxCapacity } }}</mat-hint>
+        <mat-error><app-fit-field-error [control]="form.controls.capacity" /></mat-error>
+      </mat-form-field>
+    </div>
+
+    <mat-form-field appearance="outline" subscriptSizing="dynamic">
+      <mat-label>{{ 'FLEET.BOATS.CONDITION' | translate }}</mat-label>
+      <mat-select formControlName="condition">
+        @for (o of conditionOptions; track o.value) {
+          <mat-option [value]="o.value">{{ o.labelKey | translate }}</mat-option>
+        }
+      </mat-select>
+      <mat-hint>{{ 'FLEET.BOATS.CONDITION_HINT' | translate }}</mat-hint>
+      <mat-error><app-fit-field-error [control]="form.controls.condition" /></mat-error>
+    </mat-form-field>
+  </mat-dialog-content>
+
+  <mat-dialog-actions align="end">
+    <button mat-stroked-button type="button" (click)="cancel()" [disabled]="isSaving">
+      {{ 'COMMON.CANCEL' | translate }}
+    </button>
+    <button mat-raised-button color="primary" type="submit" [disabled]="isSaving">
+      @if (isSaving) {
+        <mat-spinner diameter="18"></mat-spinner>
+      }
+      {{ 'COMMON.SAVE' | translate }}
+    </button>
+  </mat-dialog-actions>
+</form>

@@ -140,7 +140,11 @@
     "OPEN_MENU": "Otvori meni"
   },
      "OWNER": {
-    "MENU": { "OVERVIEW": "Overview" },
+    "MENU": {
+  "OVERVIEW": "Overview",
+  "BOATS": "Boats",
+  "EQUIPMENT": "Equipment"
+},
     "HOME": {
       "TITLE": "Overview",
       "EMPTY_TITLE": "Start by adding your first tour",
@@ -186,6 +190,71 @@
     "TITLE": "Settings",
     "EMPTY": "Application settings go here (e.g. company details, default currency, business rules). Personal data and password are on the “My profile” page."
   },
+  "FLEET": {
+      "EQUIPMENT_CATEGORY": {
+    "HELMET": "Helmet",
+    "LIFE_JACKET": "Life jacket",
+    "PADDLE": "Paddle",
+    "WETSUIT": "Wetsuit",
+    "OTHER": "Other"
+  },
+  "EQUIPMENT_CONDITION": {
+    "GOOD": "Good",
+    "DAMAGED": "Damaged",
+    "RETIRED": "Retired"
+  },
+  "EQUIPMENT": {
+    "TITLE": "Equipment",
+    "SUBTITLE": "Your agency's equipment by category, size and quantity.",
+    "ADD": "Add equipment",
+    "ADD_TITLE": "New equipment",
+    "EDIT_TITLE": "Edit equipment",
+    "CATEGORY": "Category",
+    "SIZE": "Size",
+    "SIZE_HINT": "Optional, e.g. S, M, L or 42",
+    "QUANTITY": "Quantity",
+    "QUANTITY_HINT": "Cannot be negative",
+    "CONDITION": "Condition",
+    "NO_DATA": "No equipment to show",
+    "CREATED": "Equipment added.",
+    "UPDATED": "Equipment updated.",
+    "DELETE_TITLE": "Delete equipment",
+    "DELETE_MESSAGE": "The item \"{{name}}\" will be removed from the list. This cannot be undone.",
+    "DELETE_CONFIRM": "Delete equipment",
+    "DELETED": "Equipment deleted."
+  },
+  "BOAT_TYPE": {
+    "RAFT": "Raft",
+    "CATAMARAN": "Catamaran",
+    "KAYAK": "Kayak"
+  },
+  "BOAT_CONDITION": {
+    "OPERATIONAL": "Operational",
+    "IN_SERVICE": "In service",
+    "RETIRED": "Retired"
+  },
+  "BOATS": {
+    "TITLE": "Boats",
+        "ADD": "Add boat",
+    "ADD_TITLE": "New boat",
+    "EDIT_TITLE": "Edit boat",
+    "CAPACITY_HINT": "From {{min}} to {{max}} people",
+    "CONDITION_HINT": "Only an operational boat can be assigned to a tour.",
+    "CREATED": "Boat added.",
+    "UPDATED": "Boat updated.",
+    "SUBTITLE": "Your agency's boats. Only an operational boat can be assigned to a tour.",
+    "SEARCH": "Search by name",
+    "NAME": "Name",
+    "TYPE": "Type",
+    "CAPACITY": "Capacity",
+    "CONDITION": "Condition",
+    "NO_DATA": "No boats to show",
+    "DELETE_TITLE": "Delete boat",
+    "DELETE_MESSAGE": "The boat \"{{name}}\" will be removed from the list. This cannot be undone.",
+    "DELETE_CONFIRM": "Delete boat",
+    "DELETED": "Boat deleted."
+  }
+},
   "EXCHANGE_RATES": {
     "TITLE": "Exchange rates",
     "SUBTITLE": "How many KM one unit of a currency is worth. A rate is valid from its date until the next rate of the same currency.",

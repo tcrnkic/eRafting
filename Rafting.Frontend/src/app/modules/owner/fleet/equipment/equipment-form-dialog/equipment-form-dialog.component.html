@@ -1,0 +1,62 @@
+<h2 mat-dialog-title>
+  {{ (isEdit ? 'FLEET.EQUIPMENT.EDIT_TITLE' : 'FLEET.EQUIPMENT.ADD_TITLE') | translate }}
+</h2>
+
+<form [formGroup]="form" (ngSubmit)="save()" class="equipment-form">
+  <mat-dialog-content>
+    @if (formError) {
+      <div class="error-banner" role="alert">
+        <mat-icon>error</mat-icon>
+        <span>{{ formError }}</span>
+      </div>
+    }
+
+    <mat-form-field appearance="outline" subscriptSizing="dynamic">
+      <mat-label>{{ 'FLEET.EQUIPMENT.CATEGORY' | translate }}</mat-label>
+      <mat-select formControlName="category">
+        @for (o of categoryOptions; track o.value) {
+          <mat-option [value]="o.value">{{ o.labelKey | translate }}</mat-option>
+        }
+      </mat-select>
+      <mat-error><app-fit-field-error [control]="form.controls.category" /></mat-error>
+    </mat-form-field>
+
+    <div class="row">
+      <mat-form-field appearance="outline" subscriptSizing="dynamic">
+        <mat-label>{{ 'FLEET.EQUIPMENT.SIZE' | translate }}</mat-label>
+        <input matInput formControlName="size" [maxlength]="sizeMaxLength" autocomplete="off" />
+        <mat-hint>{{ 'FLEET.EQUIPMENT.SIZE_HINT' | translate }}</mat-hint>
+        <mat-error><app-fit-field-error [control]="form.controls.size" /></mat-error>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" subscriptSizing="dynamic">
+        <mat-label>{{ 'FLEET.EQUIPMENT.QUANTITY' | translate }}</mat-label>
+        <input matInput type="number" formControlName="quantity" min="0" step="1" />
+        <mat-hint>{{ 'FLEET.EQUIPMENT.QUANTITY_HINT' | translate }}</mat-hint>
+        <mat-error><app-fit-field-error [control]="form.controls.quantity" /></mat-error>
+      </mat-form-field>
+    </div>
+
+    <mat-form-field appearance="outline" subscriptSizing="dynamic">
+      <mat-label>{{ 'FLEET.EQUIPMENT.CONDITION' | translate }}</mat-label>
+      <mat-select formControlName="condition">
+        @for (o of conditionOptions; track o.value) {
+          <mat-option [value]="o.value">{{ o.labelKey | translate }}</mat-option>
+        }
+      </mat-select>
+      <mat-error><app-fit-field-error [control]="form.controls.condition" /></mat-error>
+    </mat-form-field>
+  </mat-dialog-content>
+
+  <mat-dialog-actions align="end">
+    <button mat-stroked-button type="button" (click)="cancel()" [disabled]="isSaving">
+      {{ 'COMMON.CANCEL' | translate }}
+    </button>
+    <button mat-raised-button color="primary" type="submit" [disabled]="isSaving">
+      @if (isSaving) {
+        <mat-spinner diameter="18"></mat-spinner>
+      }
+      {{ 'COMMON.SAVE' | translate }}
+    </button>
+  </mat-dialog-actions>
+</form>

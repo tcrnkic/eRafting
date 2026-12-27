@@ -109,6 +109,9 @@ public static class DependencyInjection
             o.AddPolicy(PolicyNames.Admin, policy => policy
                 .RequireAuthenticatedUser()
                 .RequireClaim("is_admin", "true"));
+            o.AddPolicy(PolicyNames.Manager, policy => policy
+                .RequireAuthenticatedUser()
+                .RequireClaim("is_manager", "true"));   
         });
 
         // Swagger with Bearer auth

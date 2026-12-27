@@ -12,7 +12,10 @@ export class OwnerLayoutComponent {
     {
       items: [
         { icon: 'dashboard', labelKey: 'OWNER.MENU.OVERVIEW', route: '/owner' },
-        { icon: 'manage_accounts', labelKey: 'ADMIN_PANEL.MENU.MY_PROFILE', route: '/owner/profile' }
+        { icon: 'sailing', labelKey: 'OWNER.MENU.BOATS', route: '/owner/boats' },
+        { icon: 'inventory_2', labelKey: 'OWNER.MENU.EQUIPMENT', route: '/owner/equipment' },
+        { icon: 'manage_accounts', labelKey: 'ADMIN_PANEL.MENU.MY_PROFILE', route: '/owner/profile' },
+        
       ]
     }
   ];

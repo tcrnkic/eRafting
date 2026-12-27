@@ -2,6 +2,7 @@
 using Rafting.Domain.Entities.Agencies;
 using Rafting.Domain.Entities.Booking;
 using Rafting.Domain.Entities.Finance;
+using Rafting.Domain.Entities.Fleet;
 using Rafting.Domain.Entities.Notifications;
 
 
@@ -22,6 +23,11 @@ public partial class DatabaseContext : DbContext, IAppDbContext
     public DbSet<CurrencyEntity> Currencies => Set<CurrencyEntity>();
     public DbSet<ExchangeRateEntity> ExchangeRates => Set<ExchangeRateEntity>();
     public DbSet<NotificationEntity> Notifications => Set<NotificationEntity>();
+
+    public DbSet<BoatEntity> Boats => Set<BoatEntity>();
+
+    public DbSet<EquipmentEntity> Equipment => Set<EquipmentEntity>();
+
     private readonly TimeProvider _clock;
     public DatabaseContext(DbContextOptions<DatabaseContext> options, TimeProvider clock) : base(options)
     {

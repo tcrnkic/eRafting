@@ -5,9 +5,10 @@ import { OwnerHomeComponent } from './owner-home/owner-home.component';
 import { OwnerLayoutComponent } from './owner-layout/owner-layout.component';
 import { OwnerRoutingModule } from './owner-routing-module';
 import { BoatsComponent } from './fleet/boats/boats.component';
+import { BoatFormDialogComponent } from './fleet/boats/boat-form-dialog/boat-form-dialog.component';
 
 @NgModule({
-  declarations: [OwnerLayoutComponent, OwnerHomeComponent, BoatsComponent],
+  declarations: [OwnerLayoutComponent, OwnerHomeComponent, BoatsComponent, BoatFormDialogComponent],
   imports: [
     OwnerRoutingModule,
     SharedModule,

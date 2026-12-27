@@ -213,7 +213,14 @@
     "DELETE_TITLE": "Brisanje čamca",
     "DELETE_MESSAGE": "Čamac \"{{name}}\" bit će uklonjen iz liste. Ova radnja se ne može poništiti.",
     "DELETE_CONFIRM": "Obriši čamac",
-    "DELETED": "Čamac je obrisan."
+    "DELETED": "Čamac je obrisan.",
+        "ADD": "Dodaj čamac",
+    "ADD_TITLE": "Novi čamac",
+    "EDIT_TITLE": "Izmjena čamca",
+    "CAPACITY_HINT": "Od {{min}} do {{max}} osoba",
+    "CONDITION_HINT": "Samo ispravan čamac može se dodijeliti turi.",
+    "CREATED": "Čamac je dodan.",
+    "UPDATED": "Čamac je izmijenjen."
   }
 },
   "EXCHANGE_RATES": {

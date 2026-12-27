@@ -20,7 +20,8 @@ import { BaseListPagedComponent } from '../../../../core/components/base-classes
 import { getErrorMessage } from '../../../../core/interceptors/error-logging-interceptor.service';
 import { ToasterService } from '../../../../core/services/toaster.service';
 import { DialogHelperService } from '../../../shared/services/dialog-helper.service';
-
+import { MatDialog } from '@angular/material/dialog';
+import { BoatFormDialogComponent, BoatFormDialogData } from './boat-form-dialog/boat-form-dialog.component';
 /**
  * Čamci agencije (/owner/boats): lista s filterima i paginacijom, brisanje uz potvrdu.
  * Filteri su opcionalni i kombinuju se (I), isto kao u backend handleru.
@@ -40,6 +41,7 @@ export class BoatsComponent
   private toaster = inject(ToasterService);
   private translate = inject(TranslateService);
   private destroyRef = inject(DestroyRef);
+  private dialog = inject(MatDialog);
 
   readonly displayedColumns = ['name', 'type', 'capacity', 'condition', 'actions'];
 
@@ -102,6 +104,19 @@ export class BoatsComponent
 
   conditionLabel(condition: BoatCondition): string {
     return BOAT_CONDITION_LABELS[condition];
+  }
+    /** Bez argumenta = novi čamac, sa čamcem = izmjena. */
+  openForm(boat?: ListBoatsQueryDto): void {
+    this.dialog
+      .open<BoatFormDialogComponent, BoatFormDialogData, boolean>(BoatFormDialogComponent, {
+        width: '560px',
+        maxWidth: '95vw',
+        disableClose: true, // da se unos ne izgubi slučajnim klikom pored
+        data: { boat }
+      })
+      .afterClosed()
+      .pipe(filter((saved) => saved === true))
+      .subscribe(() => this.loadPagedData());
   }
   onDelete(boat: ListBoatsQueryDto): void {
     this.dialogHelper

@@ -1,0 +1,40 @@
+@use '../../../../shared/styles/tokens' as t;
+
+.boat-form {
+  min-width: 480px;
+  max-width: 100%;
+
+  @media (max-width: 600px) {
+    min-width: 0;
+  }
+}
+
+mat-form-field {
+  width: 100%;
+  margin-bottom: t.$space-2;
+}
+
+// prvo polje: da se plutajuća labela outline polja ne siječe o naslov dijaloga
+mat-dialog-content {
+  padding-top: 8px;
+}
+.row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: 0 16px;
+
+  @media (max-width: 600px) {
+    grid-template-columns: 1fr;
+  }
+}
+.error-banner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: t.$space-2;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: t.$error-bg;
+  color: t.$error;
+}

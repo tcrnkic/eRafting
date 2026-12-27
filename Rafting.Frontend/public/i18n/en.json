@@ -202,6 +202,13 @@
   },
   "BOATS": {
     "TITLE": "Boats",
+        "ADD": "Add boat",
+    "ADD_TITLE": "New boat",
+    "EDIT_TITLE": "Edit boat",
+    "CAPACITY_HINT": "From {{min}} to {{max}} people",
+    "CONDITION_HINT": "Only an operational boat can be assigned to a tour.",
+    "CREATED": "Boat added.",
+    "UPDATED": "Boat updated.",
     "SUBTITLE": "Your agency's boats. Only an operational boat can be assigned to a tour.",
     "SEARCH": "Search by name",
     "NAME": "Name",
